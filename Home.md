@@ -31,6 +31,7 @@ showed that the rotation reported by the gyro corresponded within ~3% of the rat
 - TODO: test other filters if available
 - TODO: test with sensor coaxial with rotation axis
 - TODO: see if there is a rate-dependence on the error
+- TODO: the filter file `Adafruit_AHRS_NXPFusion.cpp` contains a lot of constants for parameters like sensor noise and drift. Are these set to optimum numbers for the FXAS21002C?
 
 ## Resources
 1. https://github.com/SignalK/signalk-imu
