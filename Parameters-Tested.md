@@ -1,6 +1,6 @@
 # Parameters Important to Boaters
 Following are the parameters that appear to be important for marine use. A link is provided to more details and results.
-- [[Heading Accuracy and Repeatability|Accuracy.md]]
+- [[Heading Accuracy and Repeatability|Accuracy]]
 - [[Immunity to changes in pitch, roll, and acceleration|Motion-Immunity.md]]
 - [[Timely Response to turns|Step-Response.md]]
 - [[Drift-free Reading while Stationary|Stationary-Drift.md]]
