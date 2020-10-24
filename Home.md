@@ -2,9 +2,17 @@
 
 Here's a collection of test plans, results, thoughts, and discussion relating to the performance of the FXOS8700/FXAS21002 combination orientation sensor. Select sub-pages for more details on each topic.
 
-## [[Testing|Parameters Tested]]
+## Work-In-Progress
+List here what's happening, and who is doing it.
+- [ ] obtain copy of NXP Fusion Library, port it to SensESP environment _(Bjarne)_
+- [ ] investigate reason for drifting heading _(Daniel?)_
+- [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
+- [ ] develop testing methods and plans as needed _(all)_
+- [ ] add to this wiki as we learn (ongoing) _(all)_
 
-## [[Apparatus and Setup|Apparatus and Setup]]
+## [[Testing sub-page|Parameters Tested]]
+
+## [[Apparatus and Setup sub-page|Apparatus and Setup]]
 
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
