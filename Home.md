@@ -4,14 +4,6 @@
 
 ## [[Testing|Parameters Tested]]
 
-#### Thoughts
-
-- TODO: test at max sensor rate (800 Hz)
-- TODO: test filter using synthetic data
-- TODO: test other filters if available
-- TODO: test with sensor coaxial with rotation axis
-- TODO: see if there is a rate-dependence on the error
-- TODO: the filter file `Adafruit_AHRS_NXPFusion.cpp` contains a lot of constants for parameters like sensor noise and drift. Are these set to optimum numbers for the FXAS21002C?
 
 ## Sensor Fusion Algorithm
 Using the Adafruit AHRS code, which in the source indicates it is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.0.0 released.
