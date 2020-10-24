@@ -5,11 +5,7 @@
 ## [[Testing|Parameters Tested]]
 
 #### Thoughts
-- sometimes get much worse over/undershoot.
-- not caused by exceeding maximum rotation speed gyro can report (currently 250 degrees/sec)
-- doesn't seem to be caused by incorrect scaling of the gyro output, as a separate test in which the wheel was allowed to freely rotate
-showed that the rotation reported by the gyro corresponded within ~3% of the rate measured by a position sensor located on the rim of the wheel.
-- the sensor defaults to not using the built-in 32-sample FIFO - i.e. the measured rotations are realtime, not buffered. So it does not appear to be caused by a temporal lag between actual motion and measured motion.
+
 - TODO: test at max sensor rate (800 Hz)
 - TODO: test filter using synthetic data
 - TODO: test other filters if available
