@@ -4,7 +4,8 @@ Here's a collection of test plans, results, thoughts, and discussion relating to
 
 ## Work-In-Progress
 List here what's happening, and who is doing it.
-- [ ] obtain copy of NXP Fusion Library, port it to SensESP environment _(Bjarne)_
+- [x] obtain copy of NXP Fusion Library, 
+- [ ] port library to SensESP environment _(Bjarne)_
 - [ ] investigate reason for drifting heading _(Daniel?)_
 - [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
 - [ ] develop testing methods and plans as needed _(all)_
