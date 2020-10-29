@@ -5,8 +5,8 @@ Here's a collection of test plans, results, thoughts, and discussion relating to
 ## Work-In-Progress
 List here what's happening, and who is doing it.
 - [x] obtain copy of NXP Fusion Library, 
-- [ ] port library to SensESP environment _(Bjarne)_
-- [ ] investigate reason for drifting heading _(Daniel?)_
+- [ ] port library to SensESP environment _(Bjarne)_  Presently getting the I2C routines sorted out.
+- [ ] investigate reason for drifting heading _(Daniel?)_  Magnetic environmental interference is one likely cause.
 - [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
 - [ ] develop testing methods and plans as needed _(all)_
 - [ ] add to this wiki as we learn (ongoing) _(all)_
@@ -18,7 +18,7 @@ List here what's happening, and who is doing it.
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
 
-The SensESP orientation sensor is using the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.00 released, which includes improved calibration features and faster CPU performance apparently. It is likely worthwhile porting this latest version.
+The SensESP orientation sensor is using the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. I've got this version compiling for the ESP32, and am now debugging the I2C comms.
 
 In Resource 6, NXP says "...the equations of motion at the heart of this and many other fusion-based systems assume that all quantities are measured at the same moments in time. This may not even be possible to do, as there is no common set of sampling frequencies that apply to all sensors.The easiest way to deal with this problem is to ignore it via the simple expedient of polling all sensors at a fixed rate, while setting their internal sample rates high enough that you can ignore any sample time jitter. You might even want to sample at a much higher rate so that you can filter raw sensor samples to reduce noise. This approach has been taken by all prior versions of the sensor fusion library. Version 7.00 of the fusion library adds support for sensor hardware FIFOs."  
 
