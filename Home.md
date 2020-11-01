@@ -20,7 +20,7 @@ List here what's happening, and who is doing it.
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
 
-The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. I've ported this version to the ESP32, and it now displays data on [NXP's **Sensor Fusion Toolbox** Windows app](8).
+The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. I've ported this version to the ESP32, and it now displays data on NXP's **Sensor Fusion Toolbox** Windows app (reference 8 below).
 
 Initial impressions are that the Toolbox will be very useful in developing and debugging orientation sensors (which shouldn't be surprising, as that's what it was intended to do ;-)  The Toolbox doesn't perform any of the sensor fusion itself (that's all run on the ESP or other microprocessor) but rather displays the results of the various algorithms graphically. It also shows calibration results and the amount of magnetic interference being sensed.
 
