@@ -6,7 +6,8 @@ Here's a collection of test plans, results, thoughts, and discussion relating to
 List here what's happening, and who is doing it.
 - [x] obtain copy of NXP Fusion Library, version 7 
 - [x] port library to ESP platform _(Bjarne)_
-- [ ] add wireless streaming of data _(Bjarne)_
+- [X] add wireless streaming of data _(Bjarne)_
+- [ ] code cleanup 
 - [ ] integrate with SensESP _(Bjarne)_
 - [ ] investigate reason for drifting heading _(Daniel?)_  Magnetic environmental interference is one likely cause.
 - [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
@@ -20,7 +21,7 @@ List here what's happening, and who is doing it.
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
 
-The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. I've ported this version to the ESP32, and it now displays data on NXP's **Sensor Fusion Toolbox** Windows app (reference 8 below).
+The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. This project is my port of version 7.20 to the ESP32. It now displays data on NXP's **Sensor Fusion Toolbox** Windows app (reference 8 below), and it is intended to eventually work with the SensESP project.
 
 Initial impressions are that the Toolbox will be very useful in developing and debugging orientation sensors (which shouldn't be surprising, as that's what it was intended to do ;-)  The Toolbox doesn't perform any of the sensor fusion itself (that's all run on the ESP or other microprocessor) but rather displays the results of the various algorithms graphically. It also shows calibration results and the amount of magnetic interference being sensed.
 
@@ -40,3 +41,5 @@ While going through the exercise of porting the fusion code, these major improve
 6. [NXP User Guide to Sensor Fusion Library](https://www.nxp.com/docs/en/user-guide/NSFK_Prod_UG.pdf)
 7. [NXP Sensor Fusion Library Datasheet for Kinetis MCUs](https://www.nxp.com/docs/en/data-sheet/NSFK_DS.pdf)
 8. [NXP Sensor Fusion Toolbox for Windows](https://www.nxp.com/webapp/sps/download/license.jsp?colCode=SENSORFUSIONREV7)
+9. [NXP Application Note AN5017 - Coordinate Systems](https://www.nxp.com/docs/en/application-note/AN5017.pdf)
+
