@@ -7,7 +7,7 @@ List here what's happening, and who is doing it.
 - [x] obtain copy of NXP Fusion Library, version 7 
 - [x] port library to ESP platform _(Bjarne)_
 - [X] add wireless streaming of data _(Bjarne)_
-- [ ] code cleanup 
+- [X] code cleanup 
 - [ ] integrate with SensESP _(Bjarne)_
 - [ ] investigate reason for drifting heading _(Daniel?)_  Magnetic environmental interference is one likely cause.
 - [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
