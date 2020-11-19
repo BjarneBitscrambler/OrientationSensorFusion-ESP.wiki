@@ -20,4 +20,4 @@ Over the longer term, the reported heading varied by about +/- 3 degrees in 10 h
 ![Long-term Heading Drift while sensor stationary](./images/2020-11-19_LongtermStability.png?raw=true "Long-term Heading Drift while sensor stationary")
 
 The histogram of readings appears approximately Gaussian and is shown here:
-![Histogram of readings during 10 hours](./images/2020-11-19_HeadingHistogram?raw=true "Histogram of Readings during 10 hours")
+![Histogram of readings during 10 hours](./images/2020-11-19_HeadingHistogram.png?raw=true "Histogram of Readings during 10 hours")
