@@ -10,9 +10,14 @@ An ESP32 loaded with the current fusion code was streaming readings via WiFi to 
 
 Several trials in which the sensor was held steady for several minutes were conducted. Data was logged by the Toolbox to a file, and the reported magnetic heading was later graphed.
 
+A trial of slightly over 10 hours was also conducted, with the heading recorded every 1.0 seconds. This test took place overnight with no known disturbances (magnetic or mechanical) in the room.
+
 ## Results
 The reported heading varied by about +/- 1 degree over several minutes. A typical plot from one of the trials is shown below.
 ![Heading Drift while sensor stationary](./images/HeadingDrift.png?raw=true "Heading Drift while sensor stationary")
 
-## Further Work
-A longer period of time (hours? days?) should be tested.
+Over the longer term, the reported heading varied by about +/- 3 degrees in 10 hours, with a standard deviation of 0.76 degrees. I speculate that the increase in average reading by about 2 degrees around the 20 minute mark might be related to the system warming up (it had not been running for several hours previous to the start of the test), or an unnoticed disturbance in the room. The plot is shown below.
+![Long-term Heading Drift while sensor stationary](./images/2020-11-19_LongtermStability.png?raw=true "Long-term Heading Drift while sensor stationary")
+
+The histogram of readings appears approximately Gaussian and is shown here:
+![Histogram of readings during 10 hours](./images/2020-11-19_HeadingHistogram?raw=true "Histogram of Readings during 10 hours")
