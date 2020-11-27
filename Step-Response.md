@@ -1,4 +1,25 @@
-# Step Response 
+# Step Response - Version 7.2 Algorithm
+The below results and discussion relate to testing done with version 7.2 of the NXP Sensor Fusion algorithm (as ported to the ESP platform in this project). Some earlier results using version 4.2 of the NXP Sensor Fusion algorithm (as incorporated in the Adafruit AHRS library) are found [below](#step-response-version-4.2-algorithm).
+
+## Method
+Place the sensor on a rotatable test fixture. Let the heading reading settle. Manually rotate the fixture at between 50 and 250 degrees/second to a new position and hold the sensor stationary at that position for about 10 seconds. Record the heading as it settles to the new position. Then rotate the fixture back to another starting position and repeat. Use starting positions about 45 or 90 degrees in both directions from the stopping point.
+
+The stopping point was the same in all the trials, but was visually determined so there is an estimated variability in the absolute position of the stopping point of about +/- 1 degree.
+
+## Results
+The heading settles to within about 2 degrees of the stopping point heading in about 1 second. There is a little undershoot, i.e. the heading appears to lag the true position slightly and catches up once the motion has ceased (as judged by the Rate-of-turn parameter from the gyroscope sensor). It was not noticed whether the amount of undershoot was related to the speed of the rotation.
+
+Here is the entire test sequence with 15 trials. ![Settling Time Entire Test](images/2020-11-26_SettlingTime.png)
+
+Each of the trials was shifted such that the stopping of motion corresponded with zero-time, and plotted with all 15 trials overlaid. ![Settling Time Overlaid Trials](images/2020-11-26_SettlingTime_Overlay.png)
+
+## Discussion
+The settling time after a large rotation seems acceptable. Most vessel motions will be of a slower and smaller amount, so the undershoot will likely be diminished as well (though this hasn't been tested).  The repeatability of the heading at the stopping position was good, at about +/- 1.5 degrees, considering that the stopping position was visually judged using a mark on the wheel and therefore had a variability of its own of about 1 or 2 degrees.
+
+It appears, based on these limited trials, that the version 7.2 algorithm is improved over version 4.2 in its ability to settle on the correct heading following a rotation. It is not known what particular change in the algorithm has accomplished this, or even whether it is due to an external factor. More experience using the version 7.2 algorithm may provide more certainty in this.
+
+# Step Response - Version 4.2 Algorithm
+The below results and discussion relate to testing done with version 4.2 of the NXP Sensor Fusion algorithm (as incorporated in the Adafruit AHRS library). Results were not very satisfactory, mainly because of over/undershoot and/or long settling time once motion had stopped. See discussion.
 
 ## Method
 Place the sensor on a rotatable test fixture. Let the heading reading settle. Manually rotate the fixture quickly (< 1 second) to a new position and record the heading as it (hopefully) settles to the new position. Then rotate the fixture back to the approximate starting position (to observe the response in both directions).
