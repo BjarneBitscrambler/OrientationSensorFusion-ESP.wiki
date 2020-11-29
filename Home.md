@@ -8,10 +8,10 @@ List here what's happening, and who is doing it.
 - [x] port library to ESP platform _(Bjarne)_
 - [X] add wireless streaming of data _(Bjarne)_
 - [X] code cleanup 
+- [ ] C++ wrapper for fusion code (in progress) _(Bjarne)_
 - [ ] integrate with SensESP _(Bjarne)_
-- [ ] investigate reason for drifting heading _(Daniel?)_  Magnetic environmental interference is one likely cause.
-- [ ] investigate reason for over/undershoot in heading response _(Bjarne, Daniel?)
-- [ ] develop testing methods and plans as needed _(all)_
+- [x] initial comparisons of fusion algorithms versions 4 and 7
+- [ ] stability, accuracy, step response testing (ongoing)
 - [ ] add to this wiki as we learn (ongoing) _(all)_
 
 ## [[Performance and Testing sub-page|Parameters Tested]]
