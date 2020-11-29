@@ -21,6 +21,13 @@ A following trial was successful. Prior to this trial, I ran the Sensor Fusion T
 ![Accuracy](./images/2020-11-28_AbsoluteAccuracy4.png?raw=true "Stable Heading while pointed in known direction")
 
 ## Discussion - Accuracy
-I had initially believed the wandering heading to be due to the temperature change in moving from indoors (approx 17 C) to outdoors (approx 6 C), however even after 10 minutes outside the heading during the initial test had not stabilized. Checking with the Toolbox software showed that Magnetic Interference was detected (i.e. calibration was unsuited to the location), so the sensor was recalibrated and retested successfully. I do not know why it was insufficient to simply move the sensor around in order to calibrate it (as was tried in the first attempt); instead it functioned only after saving the new calibration to NVM. Further testing of this is needed. This also suggests that several functions should be added to the fusion code wrapper: one to indicate when magnetic interference is detected; and one to save a new magnetic calibration. It might also be useful to add a function to read the FXOS8700 temperature register, as it is uncertain to what extent the cooler outside temperature contributed to the need to recalibrate.
+I had initially believed the wandering heading to be due to the temperature change in moving from indoors (approx 17 C) to outdoors (approx 6 C), however even after 10 minutes outside the heading during the initial test had not stabilized. Checking with the Toolbox software showed that Magnetic Interference was detected (i.e. calibration was unsuited to the location), so the sensor was recalibrated and retested successfully. I do not know why it was insufficient to simply move the sensor around in order to calibrate it (as was tried in the first attempt); instead it functioned only after saving the new calibration to NVM. The actual calibration values were indeed quite different:
+| Date | Hard Iron V[x] | V[y] | V[z] |
+| --- | --- | --- | --- |
+| 13 Nov 2020 | 14.90 | -17.30 | -45.50 |
+| 28 Nov 2020 | -13.30 | -48.90 | -44.20 |
+
+
+Further testing of this is needed. This also suggests that several functions should be added to the fusion code wrapper: one to indicate when magnetic interference is detected; and one to save a new magnetic calibration. It might also be useful to add a function to read the FXOS8700 temperature register, as it is uncertain to what extent the cooler outside temperature contributed to the need to recalibrate.
 
 Once performing well, the absolute accuracy of the sensor was quite satisfactory.
