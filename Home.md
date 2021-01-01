@@ -5,11 +5,11 @@ Here's a collection of test plans, results, thoughts, and discussion relating to
 ## Work-In-Progress
 List here what's happening, and who is doing it.
 - [x] obtain copy of NXP Fusion Library, version 7 
-- [x] port library to ESP platform _(Bjarne)_
-- [X] add wireless streaming of data _(Bjarne)_
+- [x] port library to ESP platform
+- [X] add wireless streaming of data
 - [X] code cleanup 
-- [ ] C++ wrapper for fusion code (in progress) _(Bjarne)_
-- [ ] integrate with SensESP _(Bjarne)_
+- [X] C++ wrapper for fusion code
+- [ ] integrate with SensESP (in progress) _(Bjarne)_
 - [x] initial comparisons of fusion algorithms versions 4 and 7
 - [ ] stability, accuracy, step response testing (ongoing)
 - [ ] add to this wiki as we learn (ongoing) _(all)_
@@ -21,7 +21,7 @@ List here what's happening, and who is doing it.
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
 
-The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. This project is my port of version 7.20 to the ESP32. It now displays data on NXP's **Sensor Fusion Toolbox** Windows app (reference 8 below), and it is intended to eventually work with the SensESP project.
+The SensESP orientation sensor uses the Adafruit AHRS code, which is derived from https://github.com/memsindustrygroup/Open-Source-Sensor-Fusion/  This location has lots of info, including that it is based on Freescale's version 4.2.2 Sensor Fusion library. NXP now has version 7.20 released, which includes improved calibration features and faster CPU performance apparently. This project is my port of version 7.20 to the ESP32. It now displays data on NXP's **Sensor Fusion Toolbox** Windows app (reference 8 below). An interface class has now also been  created that works with the SensESP project, and a PR is place to make this more permanent.
 
 Initial impressions are that the Toolbox will be very useful in developing and debugging orientation sensors (which shouldn't be surprising, as that's what it was intended to do ;-)  The Toolbox doesn't perform any of the sensor fusion itself (that's all run on the ESP or other microprocessor) but rather displays the results of the various algorithms graphically. It also shows calibration results and the amount of magnetic interference being sensed.
 
