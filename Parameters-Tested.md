@@ -13,3 +13,7 @@ With version 7.2 of NXP's sensor fusion ported to the ESP32, and having observed
 - magnetic calibration while in regular operation
 - fast execution. The fusion algorithm operates with a cycle time of less than 900 us on data from sensors sampled at 200 Hz, giving position updates at 40 Hz.
 - improved balance between gyro, accelerometer, and magnetometer inputs during rapid jerky motion. Subjectively, this algorithm settles faster than version 4.2.
+
+## Other Tested Parameters
+While not essential to providing vessel orientatation, some other parameters that have been or will be tested are:
+- [[Temperature Of IC Die|Temperature]]
