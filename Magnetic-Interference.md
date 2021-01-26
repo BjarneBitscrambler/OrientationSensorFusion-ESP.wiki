@@ -23,7 +23,7 @@ The magnetic **inclination angle** of about 70 degrees is as expected, and is on
 The **magnetic noise covariance** is a more powerful determinant of whether interference is occurring. This was visualized easiest by plotting a 1 s time-average of the log of the noise covariance value. This parameter remained less than -3.25 during all the un-interfered periods, and rose markedly higher when subjected to interference by the pen and the magnet. If one assumes a threshold of -3.25, this would correspond to an actual noise covariance **value of 0.00056; if this parameter rises above this level one can assume that magnetic interference is present**.
 
 Results are shown here:
-![Key Parameters reported by sensor during Magnetic Disturbances](./images/2020-01-25_MagneticInterference.png?raw=true "Key parameters reported during Magnetic Disturbances")
+![Key Parameters reported by sensor during Magnetic Disturbances](./images/2021-01-25_MagneticInterference.png?raw=true "Key parameters reported during Magnetic Disturbances")
 
 ## Further Testing
 A test reporting the compass heading simultaneous with the above magnetic parameters, while the sensor is subjected to a disturbance, would be useful to confirm that the thresholds at which the parameters indicate interference correspond with actual distubrances in the compass heading.
