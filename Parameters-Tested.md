@@ -18,3 +18,4 @@ With version 7.2 of NXP's sensor fusion ported to the ESP32, and having observed
 While not essential to providing vessel orientatation, some other parameters that have been or will be tested are:
 - [[Temperature Of IC Die|Temperature]]
 - [[Calibration Process|Calibration]]
+- [[Magnetic Interference|Magnetic-Interference]]
