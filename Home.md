@@ -30,6 +30,7 @@ While going through the exercise of porting the fusion code, these major improve
 - many internal parameters and intermediate results of the fusion algorithms are stored in a structure that is easily accessed. In fact, most of the contents of this struct are sent to the Fusion Toolbox application, where they can easily be seen and some can be adjusted.
 - magnetic calibration runs in parallel with the fusion algorithm, so one can monitor the magnetic environment of the sensor while in use and adjust the calibration if necessary.
 
+## [[Magnetic Calibration sub-page|Magnetic Calibration]]
 
 ## Resources
 1. https://github.com/SignalK/signalk-imu
