@@ -6,10 +6,6 @@ Here's a collection of test plans, results, thoughts, and discussion relating to
 - [X] real-life use aboard S/V Hoku Pa'a, ongoing since 2020
 - [ ] port to other 9-DoF orientation sensors
 
-## [[Performance and Testing sub-page|Parameters Tested]]
-
-## [[Apparatus and Setup sub-page|Apparatus and Setup]]
-
 ## Sensor Fusion Algorithm
 The Fusion algorithm is central to the performance of the sensor. A great resource for background info is reference 6 (NXP User Guide to their Sensor Fusion Library) below.
 
@@ -21,6 +17,10 @@ While going through the exercise of porting the fusion code, these major improve
 - v 7.20 supports sensor hardware's internal FIFOs. The default configuration runs the ICs at sampling rates of 400 Hz, and has the ESP32 poll the buffered data at 40 Hz. Sampling faster improves the signal to noise ratio of the processed data.
 - many internal parameters and intermediate results of the fusion algorithms are stored in a structure that is easily accessed. In fact, most of the contents of this struct are sent to the Fusion Toolbox application, where they can easily be seen and some can be adjusted.
 - magnetic calibration runs in parallel with the fusion algorithm, so one can monitor the magnetic environment of the sensor while in use and adjust the calibration if necessary.
+
+## [[Performance and Testing sub-page|Parameters Tested]]
+
+## [[Apparatus and Setup sub-page|Apparatus and Setup]]
 
 ## [[Magnetic Calibration sub-page|Magnetic Calibration]]
 
