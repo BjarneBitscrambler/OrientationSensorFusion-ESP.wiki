@@ -3,16 +3,8 @@
 Here's a collection of test plans, results, thoughts, and discussion relating to the performance of the FXOS8700/FXAS21002 combination orientation sensor. Select sub-pages for more details on each topic.
 
 ## Work-In-Progress
-- [x] obtain copy of NXP Fusion Library, version 7 
-- [x] port library to ESP platform
-- [X] add wireless streaming of data
-- [X] code cleanup 
-- [X] C++ wrapper for fusion code
-- [X] integrate with SensESP (in progress)
-- [x] initial comparisons of fusion algorithms versions 4 and 7
-- [X] stability, accuracy, step response testing (ongoing)
-- [X] real-life testing shipboard (S/V Hoku Pa'a, since 2020)
-- [ ] add to this wiki as we learn
+- [X] real-life use aboard S/V Hoku Pa'a, ongoing since 2020
+- [ ] port to other 9-DoF orientation sensors
 
 ## [[Performance and Testing sub-page|Parameters Tested]]
 
