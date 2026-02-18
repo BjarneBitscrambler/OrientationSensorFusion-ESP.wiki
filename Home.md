@@ -1,4 +1,4 @@
-# Orientation Sensor Testing wiki
+# Orientation Sensor wiki
 
 Here's a collection of test plans, results, thoughts, and discussion relating to the performance of the FXOS8700/FXAS21002 combination orientation sensor. Select sub-pages for more details on each topic.
 
